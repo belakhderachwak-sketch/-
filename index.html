@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مجلة الميزان</title>
+  <style>
+    body {
+      font-family: "Cairo", sans-serif;
+      margin: 0;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #fdfdfd;
+      color: #d4a017;
+      text-align: center;
+      padding: 1.5rem 0;
+      border-bottom: 2px solid #d4a017;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 5px;
+    }
+
+    header p {
+      color: #777;
+      margin-top: 0;
+    }
+
+    nav {
+      background-color: white;
+      text-align: center;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    nav a {
+      color: #333;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #d4a017;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 2rem auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .article {
+      background-color: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+
+    .article:hover {
+      transform: translateY(-5px);
+    }
+
+    .article img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .article-content {
+      padding: 15px;
+    }
+
+    .article h3 {
+      color: #d4a017;
+      margin: 0 0 10px;
+    }
+
+    .article p {
+      color: #555;
+      line-height: 1.6;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 3rem;
+      font-size: 0.9rem;
+    }
+
+    footer span {
+      color: #d4a017;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>مجلة الميزان</h1>
+    <p>حيث يلتقي الإيمان بالعقل</p>
+  </header>
+
+  <nav>
+    <a href="#">الرئيسية</a>
+    <a href="#">الدين</a>
+    <a href="#">العلم</a>
+    <a href="#">الفكر</a>
+    <a href="#">مقالات</a>
+  </nav>
+
+  <div class="container">
+    <div class="article">
+      <img src="https://picsum.photos/400/200?random=1" alt="مقال">
+      <div class="article-content">
+        <h3>العلم بين النقل والعقل</h3>
+        <p>العلم في الإسلام لا ينفصل عن الإيمان، بل هو طريق من طرق معرفة الله واليقين بآياته.</p>
+      </div>
+    </div>
+
+    <div class="article">
+      <img src="https://picsum.photos/400/200?random=2" alt="مقال">
+      <div class="article-content">
+        <h3>ميزان الوسطية في الفهم</h3>
+        <p>منهج أهل السنة والجماعة يقوم على الاعتدال والوسطية بين الغلو والتفريط.</p>
+      </div>
+    </div>
+
+    <div class="article">
+      <img src="https://picsum.photos/400/200?random=3" alt="مقال">
+      <div class="article-content">
+        <h3>العقل نور من الله</h3>
+        <p>حين يستخدم الإنسان عقله في التأمل والتدبر، فإنه يسير على خطى الأنبياء والعلماء.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 <span>مجلة الميزان</span> | جميع الحقوق محفوظة</p>
+  </footer>
+
+</body>
+</html>
